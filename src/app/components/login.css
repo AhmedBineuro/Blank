@@ -59,15 +59,16 @@ button:hover{
 }
 .labelInputCombo>label{
     position: absolute;
-    top: 20%;
-    left: 3%;
+    pointer-events: none;
+    top: 0.5em;
+    left: 1%;
     background-color: gainsboro;
     padding-left: 0.25em;
     padding-right: 0.25em;
     transition: transform 0.2s ease-in-out;
 }
 .labelInputCombo>.filled,.labelInputCombo:focus-within>label{
-    transform: translate(2%,-90%);
+    transform: translate(3%,-1.5em);
 }
 .labelInputCombo>input{
     background-color: gainsboro;
