@@ -1,0 +1,71 @@
+.title{
+    font-size:3em;
+}
+.header{
+ display: flex;
+ flex-direction: row;
+ justify-content: space-between;   
+ align-items: center;
+}
+.header>a{
+ background-color: grey;
+ border-radius: 0.5em;
+ height: fit-content;
+ padding: 0.5em;
+ justify-content: center;
+ transition: background-color 0.2s ease-in,color 0.2s ease-in;
+}
+.header>a:hover{
+ background-color: darkgray;
+ color: white;
+ border-radius: 0.5em;
+}
+.contentContainer{
+    display: flex;
+    flex-direction: row;
+    gap:0.25em;
+    max-height: 800px;
+    border-radius: 0.5em;
+    overflow-y: auto;
+}
+.sideBar{
+    display: flex;
+    flex-direction: column;
+    padding: 0.5em;
+    min-height: fit-content;
+    min-width: fit-content;
+    gap:0.25em;
+    width: 30%;
+    background-color: lightgrey;
+    border-radius: 0.5em;
+}
+.sideBar>a{
+    width: 100%;
+    padding: 0.5em;
+    font-size: larger;
+    border-radius: 0.5em;
+    background-color: lightgrey;
+    filter: brightness(1);
+    transition: background-color 0.2s ease-in-out, color 0.5s ease-in-out,filter 0.2s ease-in-out;
+}
+.sideBar>a:hover{
+    filter: brightness(0.7);
+}
+.sideBar>a.active{
+    width: 100%;
+    background-color: black;
+    color: lightgray;
+    font-weight: bold;
+}
+.feedContainer{
+    border-radius: 0.5em;
+    padding: 0.5em;
+    background-color: lightgray;
+    width: 100%;
+    height: 85vh;
+    overflow: auto; /* or hidden depending on behavior you want */
+
+}
+.ContentBorder{
+    padding: 1em;
+}

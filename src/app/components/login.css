@@ -1,0 +1,82 @@
+*{
+    border-radius: 0.5em;
+}
+a{
+    font-weight: bold;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 90%;
+    min-height: 80vh;
+    border: solid black 8px;
+}
+.LogoTitle{
+    align-items: center;
+    justify-self: center;
+}
+button{
+    opacity: 100%;
+    transition: opacity 0.2s ease-in-out;
+}
+button:hover{
+    opacity: 85%;
+}
+.LoginInputContainer{
+    display: flex;
+    flex-direction: column;
+    background-color: gray;
+    padding: 1em;
+    gap: 0.5em;
+    width: 80%;
+}
+.showPassword{
+    background-color: gainsboro;
+    width: fit-content;
+    padding: 0.25em;
+}
+.loginButton{
+    background-color: gainsboro;
+    width: 70%;
+    padding: 0.25em;
+    align-self: center;
+}
+.LoginInterfaceContainer{
+    height: fit-content;
+    width: fit-content;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%);
+    width: 50%;
+}
+.labelInputCombo{
+    position: relative;
+    margin-top: 1em;
+    width: 100%;
+}
+.labelInputCombo>label{
+    position: absolute;
+    top: 20%;
+    left: 3%;
+    background-color: gainsboro;
+    padding-left: 0.25em;
+    padding-right: 0.25em;
+    transition: transform 0.2s ease-in-out;
+}
+.labelInputCombo>.filled,.labelInputCombo:focus-within>label{
+    transform: translate(2%,-90%);
+}
+.labelInputCombo>input{
+    background-color: gainsboro;
+    padding: 0.5em;
+    border: 0.125em solid black;
+    width: 100%;
+    transition: background-color 0.2s ease-in-out;
+}
+.LoginInputContainer>em{
+    width: fit-content;
+    color: darkred;
+}

@@ -1,0 +1,21 @@
+<div class="ContentBorder">
+  <span class="header">
+    <span class="LogoTitle">
+      <div class="LogoDiv"></div>
+      <h1 class="title">Blank Corp.</h1>
+    </span>
+    <a routerLink="/">Logout</a>
+  </span>
+  <div class="contentContainer">
+    <div class="sideBar">
+      @for (feed of feeds; track feed.id) {
+        <a [routerLink]="feed.path" routerLinkActive="active">
+          {{ feed.title }}
+        </a>
+      }
+    </div>
+    <div class="feedContainer">
+      <router-outlet> </router-outlet>
+    </div>
+  </div>
+</div>

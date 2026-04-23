@@ -1,3 +1,52 @@
 /* You can add global styles to this file, and also import other style files */
 
 @import 'tailwindcss';
+
+@font-face {
+    font-family: 'GMarket';
+    src: url("./assets/fonts/gmarket-sans.bold.otf");
+}
+h1{
+    font-size: xx-large;
+    font-family: 'GMarket', sans-serif;
+}
+h2{
+    font-size: x-large;
+    font-family: 'GMarket', sans-serif;
+}
+h3{
+    font-size: large;
+    font-family: 'GMarket', sans-serif;
+}
+ul{
+    list-style:disc inside;
+}
+li{
+    padding-left:1em;
+}
+q{
+    padding:0.5em;
+    font-size: larger;
+    font-style: italic;
+    font-weight: bolder;
+    align-self: center;
+}
+.LogoDiv{
+    width: 4em;
+    height: 4em;
+    background-image: url("./assets/images/BlankLogo.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.LogoTitle{
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+}
+.ContentBorder{
+    min-width: 90%;
+    min-height: 80vh;
+    border: solid black 8px;
+    border-radius: 2%;
+}

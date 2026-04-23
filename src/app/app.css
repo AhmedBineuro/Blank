@@ -1,0 +1,13 @@
+.main{
+    position: relative;
+    font-size: 12pt;
+    padding: 1em;
+}
+h1{
+    text-align: center;
+}
+html, body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden; /* prevents page scroll */
+}

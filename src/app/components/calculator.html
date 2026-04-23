@@ -1,0 +1,34 @@
+<h1>Calculator</h1>
+@if (secretLink !== '') {
+  <a class="hidden_link" target="_blank" [href]="secretLink"> Find the truth </a>
+}
+<div class="applicationWrapper">
+  <div class="calcFrame">
+    <div class="operationDisplay">
+      <h1 class="operationVal" name="operationVal">{{ state.operation }}</h1>
+      @if (displayAns) {
+        <h1 class="operationAns">Ans = {{ state.ans }}</h1>
+      }
+    </div>
+    <div class="buttonGrid">
+      @for (b of buttongrid; track $index) {
+        <button
+          (click)="UpdateOperation(b.label)"
+          [style.grid-column]="GetGridStyleString(b.col, b?.colEnd)"
+          [style.grid-row]="GetGridStyleString(b.row, b?.rowEnd)"
+        >
+          {{ b.label }}
+        </button>
+      }
+    </div>
+  </div>
+  <div class="historyStack">
+    <h3>History</h3>
+    @for (st of historyStack.slice().reverse(); track $index) {
+      <button (click)="SetFromHistory($index)" class="historyButton">
+        <em class="historyAns"> Ans = {{ st.ans }} </em>
+        <i class="historyOp">{{ st.operation }}</i>
+      </button>
+    }
+  </div>
+</div>

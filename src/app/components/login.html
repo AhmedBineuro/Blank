@@ -1,0 +1,36 @@
+<form #f="ngForm" (submit)="onSubmit(f)" class="LoginInterfaceContainer">
+  <span class="LogoTitle">
+    <div class="LogoDiv"></div>
+    <h1 class="title">Blank Corp.</h1>
+  </span>
+  <div class="LoginInputContainer">
+    <div class="labelInputCombo">
+      <label [class.filled]="email.value !== ''">E-mail</label>
+      <input
+        email
+        name="email"
+        [(ngModel)]="model.email"
+        #email="ngModel"
+        type="email"
+        required
+        [style.border-color]="email.invalid && email.dirty ? 'red' : 'black'"
+      />
+    </div>
+    <em *ngIf="email.invalid && email.dirty"> Please enter a valid email </em>
+    <div class="labelInputCombo">
+      <label [class.filled]="password.value !== ''">Password</label>
+      <input
+        [(ngModel)]="model.password"
+        name="password"
+        #password="ngModel"
+        [type]="passwordVisible ? 'text' : 'password'"
+        required
+      />
+    </div>
+    <button type="button" (click)="togglePasswordVisisbility()" class="showPassword">
+      {{ passwordVisible ? 'Hide' : 'Show' }} Password
+    </button>
+    <button type="submit" class="loginButton">Login</button>
+    <span> Don't have an account? <a routerLink="/register">Register here!</a> </span>
+  </div>
+</form>
